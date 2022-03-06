@@ -1,3 +1,5 @@
+For instruction on how to install the Decidr app, see the [installation section](https://github.com/DecidrApp/decidr/wiki/Installation).
+
 ## Project Proposal
 **Requirements:** [Github page](https://github.com/margaretstorey/startup2022/blob/main/presenting%20your%20ideas.md)  
 **Presentation:** [Slides](https://docs.google.com/presentation/d/1KZLrBJLNFN0qSrQHi8EvTkMtnyLh-x2ii4TGp__FJN4)
