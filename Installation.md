@@ -1,0 +1,1 @@
+Instructions will be written on how to install the APK to your phone.
