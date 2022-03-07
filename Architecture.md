@@ -1,6 +1,7 @@
 ## Back-end
-* AWS DynamoDB - data store
-* AWS AppSync - middleware
+Our back-end primarily utilizes AWS. This includes:
+* [AWS DynamoDB](https://aws.amazon.com/dynamodb/) for data storage
+* [AWS AppSync](https://aws.amazon.com/appsync/) for middleware
 
 ## Front-end
 The front-end is made using [React Native](https://reactnative.dev/). 
