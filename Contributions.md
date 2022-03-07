@@ -1,5 +1,11 @@
 ## Joe
-* Contributions  
+* React Native UI
+* Screen navigation
+* Voting UI
+* Search functionality
 
 ## Davis
-* Contributions
+* Back-end for hosting and joining rooms
+* Sending information between users in a room
+* Performing voting calculations
+* Fetching restaurants using SkipTheDishes
