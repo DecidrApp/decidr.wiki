@@ -1,4 +1,9 @@
+## Back-end
+* AWS DynamoDB - data store
+* AWS AppSync - middleware
 
-    AWS DynamoDB - data store
-    AWS AppSync - middleware
-    React Native - front end
+## Front-end
+The front-end is made using [React Native](https://reactnative.dev/). 
+Various npm packages are used alongside React Native, including:
+* [Redux](https://redux.js.org/) for global state managing
+* [React Native Draggable Flatlist](https://github.com/computerjazz/react-native-draggable-flatlist) for the voting screen
