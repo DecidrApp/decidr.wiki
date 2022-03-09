@@ -1,1 +1,1 @@
-For instruction on how to install the Decidr app, see the [installation section](https://github.com/DecidrApp/decidr/wiki/Installation).
+For instructions on how to install the Decidr app, see the [installation section](https://github.com/DecidrApp/decidr/wiki/Installation).
