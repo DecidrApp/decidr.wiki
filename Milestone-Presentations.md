@@ -8,12 +8,12 @@
 
 ## Milestone 2
 **Requirements:** [Github page](https://github.com/margaretstorey/startup2022/blob/main/milestone%202%20-%20release%20candidate.md)  
-Resources for milestone 2 will be added here.
+Slides for milestone 2 will be added here.
 
 ## Milestone 3
 **Requirements:** [Github page](https://github.com/margaretstorey/startup2022/blob/main/milestone%203%20-%20public%20beta.md)  
-Resources for milestone 3 will be added here.
+Slides for milestone 3 will be added here.
 
 ## Final submission
 **Requirements:** [Github page](https://github.com/margaretstorey/startup2022/blob/main/final%20submission.md)  
-Resources for the final submission will be added here.
+Slides for the final submission will be added here.
