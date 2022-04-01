@@ -7,4 +7,3 @@ Our back-end primarily utilizes AWS. This includes:
 The front-end is made using [React Native](https://reactnative.dev/). 
 Various npm packages are used alongside React Native, including:
 * [Redux](https://redux.js.org/) for global state managing
-* [React Native Draggable Flatlist](https://github.com/computerjazz/react-native-draggable-flatlist) for the voting screen
