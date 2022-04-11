@@ -19,7 +19,7 @@ For the second round of testing, we were able to talk to and/or interview 5 diff
 * Though there should be some sort of title text for the result, like "just barely won" or "won by a landslide".
 
 ## Person C
-**Loved the colour scheme and geometry iconography in the background
+* Loved the colour scheme and geometry iconography in the background
 * Understood that the people icons meant the number of participants
 * Understood they had to ready up
 * Wasn't exactly sure where the suggestions came from or how they were ordered? Why didn't McDonalds show up when there is one just down the street from UVic
@@ -33,9 +33,9 @@ For the second round of testing, we were able to talk to and/or interview 5 diff
 
 ## Person E
 * "It’s a super cool idea that def [_sic_] is useful in many situations (college/university houses, families etc)"
-* it looks clean and friendly to use
+* It looks clean and friendly to use
 
 ## Person F
 * Reminded them of Jackbox.TV
 * Wished it was available for iPhone
-* thought it would be cool to have music
+* Thought it would be cool to have music
