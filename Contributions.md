@@ -1,8 +1,8 @@
 ## Joe
-* React Native UI
+* React Native UI/UX
 * Screen navigation
-* Voting UI/UX
-* Search functionality
+* Search/add functionality
+* App styling and background art
 
 ## Davis
 * Back-end for hosting and joining rooms
