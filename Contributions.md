@@ -1,7 +1,7 @@
 ## Joe
 * React Native UI
 * Screen navigation
-* Voting UI
+* Voting UI/UX
 * Search functionality
 
 ## Davis
